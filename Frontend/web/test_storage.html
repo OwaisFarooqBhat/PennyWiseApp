@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Storage Test</title>
+</head>
+<body>
+    <h1>LocalStorage Test</h1>
+    <button onclick="saveToken()">Save Test Token</button>
+    <button onclick="loadToken()">Load Test Token</button>
+    <button onclick="clearToken()">Clear Test Token</button>
+    <div id="result"></div>
+
+    <script>
+        function saveToken() {
+            localStorage.setItem('test_token', 'test_value_' + Date.now());
+            document.getElementById('result').innerHTML = 'Token saved!';
+        }
+
+        function loadToken() {
+            const token = localStorage.getItem('test_token');
+            document.getElementById('result').innerHTML = 'Token: ' + (token || 'Not found');
+        }
+
+        function clearToken() {
+            localStorage.removeItem('test_token');
+            document.getElementById('result').innerHTML = 'Token cleared!';
+        }
+
+        // Auto-load on page load
+        window.onload = function() {
+            loadToken();
+        };
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "689116679182",
+    "project_id": "penny-wise-d387a",
+    "storage_bucket": "penny-wise-d387a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689116679182:android:1ba759e054b3bdeb03c05f",
+        "android_client_info": {
+          "package_name": "manage.expense.splitwise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnvRkX-rbtutI_kAqezylGHFEM53EVT1Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
